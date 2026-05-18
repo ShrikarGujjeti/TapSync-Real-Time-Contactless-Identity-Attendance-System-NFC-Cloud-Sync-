@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#1A237E"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/welcomeText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome, Master Admin"
+                    android:textSize="20sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/statsText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Loading stats..."
+                    android:textSize="13sp"
+                    android:textColor="#B3E5FC"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/manageUsersBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="👥  Manage Users"
+            android:textSize="15sp"
+            android:backgroundTint="#283593"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/addUserBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="➕  Add New User"
+            android:textSize="15sp"
+            android:backgroundTint="#1565C0"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/manageCoursesBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📚  Manage Courses &amp; Subjects"
+            android:textSize="15sp"
+            android:backgroundTint="#0277BD"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/analyticsBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📊  Global Analytics"
+            android:textSize="15sp"
+            android:backgroundTint="#00695C"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/auditLogBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📋  Audit Log"
+            android:textSize="15sp"
+            android:backgroundTint="#4527A0"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/logoutBtn"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Logout"
+            android:backgroundTint="#B71C1C"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>

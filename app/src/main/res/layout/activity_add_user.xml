@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add New User"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Role" android:textSize="13sp" android:textColor="#424242" android:layout_marginBottom="4dp" />
+        <Spinner android:id="@+id/roleSpinner" android:layout_width="match_parent"
+            android:layout_height="56dp" android:layout_marginBottom="12dp" />
+
+        <EditText android:id="@+id/nameEditText" android:layout_width="match_parent"
+            android:layout_height="56dp" android:hint="Full Name"
+            android:inputType="textPersonName" android:layout_marginBottom="12dp" />
+
+        <EditText android:id="@+id/emailEditText" android:layout_width="match_parent"
+            android:layout_height="56dp" android:hint="Email"
+            android:inputType="textEmailAddress" android:layout_marginBottom="12dp" />
+
+        <EditText android:id="@+id/passwordEditText" android:layout_width="match_parent"
+            android:layout_height="56dp" android:hint="Password (min 6 chars)"
+            android:inputType="textPassword" android:layout_marginBottom="12dp" />
+
+        <LinearLayout android:id="@+id/rollLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <EditText android:id="@+id/rollEditText" android:layout_width="match_parent"
+                android:layout_height="56dp" android:hint="Roll Number"
+                android:layout_marginBottom="12dp" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/courseLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Course" android:textSize="13sp" android:textColor="#424242"
+                android:layout_marginBottom="4dp" />
+            <Spinner android:id="@+id/courseSpinner" android:layout_width="match_parent"
+                android:layout_height="56dp" android:layout_marginBottom="12dp" />
+        </LinearLayout>
+
+        <Button android:id="@+id/createUserBtn" android:layout_width="match_parent"
+            android:layout_height="52dp" android:text="Create User"
+            android:backgroundTint="#1A237E" android:layout_marginTop="8dp" />
+
+        <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_gravity="center_horizontal"
+            android:visibility="gone" android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>

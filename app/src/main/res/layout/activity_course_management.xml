@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Courses" android:textSize="20sp"
+            android:textStyle="bold" android:textColor="#1A237E" />
+        <Button android:id="@+id/addCourseBtn" android:layout_width="wrap_content"
+            android:layout_height="40dp" android:text="+ Course" android:backgroundTint="#1565C0" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/courseRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="8dp" />
+
+    <LinearLayout android:id="@+id/subjectSection" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1.2"
+        android:orientation="vertical" android:visibility="gone"
+        android:background="#FFFFFF">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+            <TextView android:id="@+id/selectedCourseText" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Subjects" android:textSize="16sp" android:textStyle="bold"
+                android:textColor="#212121" />
+            <Button android:id="@+id/addSubjectBtn" android:layout_width="wrap_content"
+                android:layout_height="36dp" android:text="+ Subject" android:backgroundTint="#00695C" />
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/subjectRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingHorizontal="8dp" />
+    </LinearLayout>
+
+</LinearLayout>

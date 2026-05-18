@@ -1,0 +1,83 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/backBtn"
+        android:text="← Back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <!-- 🔷 SESSION HEADER -->
+    <ImageView
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@drawable/logo"/>
+
+    <TextView
+        android:id="@+id/sessionTitle"
+        android:text="Session"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- 🔷 NFC STATUS -->
+    <TextView
+        android:id="@+id/textView"
+        android:text="Tap NFC Card"
+        android:textSize="16sp"
+        android:textColor="#666"
+        android:layout_marginTop="6dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- 📊 STATS CARD -->
+    <!-- 📊 STATS CARD -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/presentCount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Present: 0"
+            android:textSize="16sp"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/absentCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Absent: 0"
+            android:textSize="16sp"/>
+    </LinearLayout>
+
+    <!-- 📋 LIST -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp"/>
+
+    <!-- 🔴 END BUTTON -->
+    <Button
+        android:id="@+id/endSessionBtn"
+        android:text="End Session"
+        android:backgroundTint="#D32F2F"
+        android:textColor="#FFFFFF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

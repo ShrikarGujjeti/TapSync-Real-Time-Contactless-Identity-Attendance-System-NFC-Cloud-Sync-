@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "739590357186",
+    "project_id": "nfcattendance-ab489",
+    "storage_bucket": "nfcattendance-ab489.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739590357186:android:ec3fa1f0a7f9a20727bb5b",
+        "android_client_info": {
+          "package_name": "com.college.nfcattendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-acsmi1JSLQLEVfauuR1Zo9rwqAdKx2k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
